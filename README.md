@@ -1,17 +1,32 @@
+<p align="right"><a href="README.fr.md"><kbd>&nbsp;🇫🇷&nbsp;Français</kbd></a></p>
+
 # textfileanalyzer
-Utilizing Tkinter and TkinterDnD2, you can easily drag and drop files, search for words, sort lines, filter lines based on keywords, and compare files to detect plagiarism.
+
+Tkinter desktop tool to inspect a text file: search for a word, sort lines, filter lines on keywords and compare two files.
 
 ## Features
-- **Drag and Drop**: Easily add files using the drag and drop functionality.
-- **Search Words**: Quickly search for specific words within the text.
-- **Sort Lines**: Sort lines in alphabetical order.
-- **Filter Lines**: Filter lines based on a set of keywords.
-- **Compare Files**: Compare two text files to find differences, ideal for plagiarism detection.
 
-## Required
-To install the required packages, use the following commands:
+- Open a `.txt` file with the **Open File** button or drag and drop
+- Search for a word and keep matching lines
+- Sort lines alphabetically
+- Keep lines containing one of several comma-separated keywords
+- Compare two files and show the differences as a unified diff
+
+## Requirements
+
+- Python 3 with Tkinter
+- `tkinterdnd2` for drag and drop
+
+## Installation
 
 ```bash
-pip install tkinter
 pip install tkinterdnd2
 ```
+
+## Usage
+
+```bash
+python fileanalyzer.py
+```
+
+Drag a `.txt` file onto the text area (or click **Open File**), then use **Search Word**, **Sort Lines**, **Filter Lines** or **Compare Files**. Each action replaces the content shown in the text area.
